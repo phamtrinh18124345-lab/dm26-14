@@ -2,8 +2,7 @@
 
 So sánh trình tự học của sinh viên đạt (Pass/Distinction) và không đạt (Fail/Withdrawn).
 
-**Trạng thái:** đã có mã và khung tài liệu tuần 1–3. **Chưa chạy trên dữ liệu thật**, chưa có kết quả.
-
+**Trạng thái:** đã hoàn thành mã, thực nghiệm trên OULAD (BBB, FFF) và bản nháp chương 5–6 cho tuần 1–3.
 ## Chạy
 1. Python 3.10+: `pip install -r requirements.txt`
 2. Tải OULAD và đặt `studentVle.csv`, `vle.csv`, `studentInfo.csv`, `courses.csv` vào `data/` (xem `data/README.md`).
