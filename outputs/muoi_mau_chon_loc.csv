@@ -1,0 +1,11 @@
+﻿module,nguồn,mẫu,sup_đạt,sup_không_đạt,growth_rate,growth_confirm,diễn giải sư phạm
+BBB,contrast_top_BBB_day_collapsed,quiz -> oucontent -> quiz -> resource,0.233,0.022,10.6,9.2,"Làm quiz, đọc nội dung, quay lại quiz rồi xem tài liệu: dấu hiệu tự kiểm tra rồi ôn lại."
+BBB,contrast_top_BBB_day_collapsed,quiz -> forumng -> oucontent -> resource,0.226,0.022,10.0,10.1,"Sau quiz, sinh viên trao đổi trên diễn đàn rồi quay lại học liệu."
+BBB,contrast_top_BBB_day_collapsed,forumng -> oucontent -> resource -> forumng,0.202,0.023,8.8,6.5,"Diễn đàn đi kèm việc đọc: hỏi, đọc, rồi quay lại thảo luận."
+BBB,contrast_top_BBB_day_collapsed,quiz -> oucontent -> quiz -> forumng,0.356,0.04,8.9,7.6,"Vòng quiz, nội dung, quiz rồi thảo luận; phổ biến hơn hẳn ở nhóm đạt."
+BBB,phase_pre_exam_BBB,forumng -> forumng -> forumng -> forumng,0.256,0.057,4.4,3.8,"Gần thi, nhóm đạt có nhiều ngày lấy diễn đàn làm hoạt động chính (không nhất thiết liên tiếp)."
+FFF,contrast_top_FFF_day_collapsed,quiz -> quiz -> quiz -> other,0.223,0.032,6.9,7.4,"Nhiều đợt làm quiz, sau đó dùng thêm công cụ phụ (loại ít gặp đã gộp)."
+FFF,contrast_top_FFF_week_collapsed,quiz -> quiz -> quiz -> forumng,0.4,0.051,7.8,9.5,Nhiều tuần lấy quiz làm trọng tâm rồi chuyển sang diễn đàn.
+FFF,contrast_top_FFF_week_collapsed,oucontent -> quiz -> quiz -> forumng,0.486,0.076,6.3,8.4,"Học nội dung, luyện quiz, rồi trao đổi."
+FFF,phase_early_FFF,quiz -> quiz -> quiz -> quiz,0.395,0.106,3.7,3.4,Ngay đầu khoá đã có nhiều ngày làm quiz: tham gia đánh giá sớm và đều.
+FFF,phase_middle_FFF,forumng -> quiz -> quiz -> forumng,0.297,0.041,7.1,6.4,"Giữa khoá, luyện quiz được kẹp giữa các lần trao đổi."
